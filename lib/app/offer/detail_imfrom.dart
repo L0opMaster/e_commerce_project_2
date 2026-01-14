@@ -2,7 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_ecommerce/app/common_widgets/icon_cart_value.dart';
 import 'package:flutter_ecommerce/app/model/ecomdata/eproduct.dart';
-import 'package:flutter_ecommerce/app/service/efetch/e_cartservice.dart';
+import 'package:flutter_ecommerce/app/service/e_cartservice.dart';
 
 class DetailImfrom extends StatefulWidget {
   // final Product product;

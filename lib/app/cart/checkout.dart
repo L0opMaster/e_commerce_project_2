@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_ecommerce/app/main_tapview/main_tapbar.dart';
-import 'package:flutter_ecommerce/app/service/efetch/e_cartservice.dart';
+import 'package:flutter_ecommerce/app/service/e_cartservice.dart';
 
 class Checkout extends StatefulWidget {
   const Checkout({super.key});

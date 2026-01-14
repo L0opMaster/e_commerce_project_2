@@ -7,7 +7,7 @@ import 'package:flutter_ecommerce/app/more/more.dart';
 import 'package:flutter_ecommerce/app/offer/offer.dart';
 import 'package:flutter_ecommerce/app/menu/menu_view.dart';
 import 'package:flutter_ecommerce/app/profile/profile_screen.dart';
-import 'package:flutter_ecommerce/app/service/efetch/efetch.dart';
+import 'package:flutter_ecommerce/app/service/efetch.dart';
 
 class MainTapbar extends StatefulWidget {
   const MainTapbar({super.key});

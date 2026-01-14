@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_ecommerce/app/cart/cart_screen.dart';
-import 'package:flutter_ecommerce/app/service/efetch/e_cartservice.dart';
+import 'package:flutter_ecommerce/app/service/e_cartservice.dart';
 
 class Iconcartvalue extends StatefulWidget {
   const Iconcartvalue({super.key});

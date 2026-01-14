@@ -11,7 +11,7 @@ import 'package:flutter_ecommerce/app/model/ecomdata/eproduct.dart';
 import 'package:flutter_ecommerce/app/model/ecomdata/eproduct_list.dart';
 import 'package:flutter_ecommerce/app/model/ecomdata/list_eitem.dart';
 import 'package:flutter_ecommerce/app/offer/detail_imfrom.dart';
-import 'package:flutter_ecommerce/app/service/efetch/e_cartservice.dart';
+import 'package:flutter_ecommerce/app/service/e_cartservice.dart';
 
 class HomeView extends StatefulWidget {
   final EproductList product;
