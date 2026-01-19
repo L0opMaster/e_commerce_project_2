@@ -10,7 +10,7 @@ class Efetch {
   static final Efetch _instance = Efetch._internal();
   factory Efetch() => _instance;
 
-  static final String _baseUrl = 'https://fafa8aca8ae5.ngrok-free.app';
+  static final String _baseUrl = 'https://d8d215ecd23d.ngrok-free.app';
   final List<String> _paths = [
     '/camera',
     '/phone',
