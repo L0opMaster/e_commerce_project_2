@@ -1,6 +1,5 @@
 # flutter_ecommerce
-
-A new Flutter project.
+Check folder project_figure to see interface project demo
 
 ## Getting Started
 
